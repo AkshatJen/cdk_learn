@@ -2,10 +2,11 @@
   "name": "aws_cdk",
   "version": "0.1.0",
   "bin": {
-    "aws_cdk": "bin/aws_cdk.js"
+    "aws_cdk": "dist/bin/aws_cdk.js"
   },
   "scripts": {
-    "build": "tsc",
+    "clean": "rm -rf dist",
+    "build": "npm run clean && tsc",
     "watch": "tsc -w",
     "test": "jest",
     "cdk": "cdk"
